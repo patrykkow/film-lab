@@ -1,0 +1,18 @@
+{
+  "name": "film-lab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Film simulation in the browser: OKLCh-based looks baked into 3D LUTs and applied on the GPU with WebGL2.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

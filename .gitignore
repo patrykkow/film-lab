@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+# Local test photos, never committed
+samples-local/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
