@@ -5,6 +5,7 @@
 [**Open Film Lab →**](https://patrykkow.github.io/film-lab/)
 
 Film Lab applies film looks to a photo in real time, lets you fine-tune them and exports the result as a full-resolution JPG, or as a `.cube` LUT for Photoshop, Premiere, Final Cut or DaVinci Resolve. The looks started as a Python script I wrote to grade my own photos; this is its interactive, browser-based version.
+
 ## Features
 
 - **Three looks**: Negative (cyan-teal shadows, crimson reds), Chrome (muted colour, olive greens, deep skies) and Nostalgic (amber highlights, gentle contrast), each with a live thumbnail of your photo.
@@ -58,3 +59,8 @@ Pushing to `main` deploys the site to GitHub Pages with `.github/workflows/deplo
 ## Notes
 
 The looks are inspired by classic film stocks and in-camera film simulations; Film Lab is not affiliated with Fujifilm.
+
+## Author
+
+Patryk Kowalczyk, Graphic Designer and Web & AI Developer, Wrocław.
+[LinkedIn](https://www.linkedin.com/in/patryk-kowalczyk-it/) · [Behance](https://www.behance.net/patrykdesign) · [GitHub](https://github.com/patrykkow)
